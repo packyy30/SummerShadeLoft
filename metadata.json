@@ -1,0 +1,43 @@
+{
+  "gallery_title": "Summershadeloft",
+  "gallery_description": "VRChat Dynamic Gallery",
+  "last_updated": "2026-07-06 22:59:37",
+  "images": [
+    {
+      "file_hash": "4e7bebb7",
+      "date": "2026-06-25",
+      "title": "",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "bd997edd",
+      "date": "2026-06-25",
+      "title": "",
+      "description": "",
+      "category": "Selfie",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "b81b08d5",
+      "date": "2026-06-28",
+      "title": "GEMBOX 2kanniv.",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [
+        "GEMBOX"
+      ],
+      "photographer": "towa"
+    }
+  ],
+  "categories": [
+    "Uncategorized",
+    "Main Event",
+    "Selfie",
+    "Landscape",
+    "Group Photo"
+  ]
+}
